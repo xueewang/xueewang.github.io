@@ -15,6 +15,25 @@ I'm a PhD candidate in [Electrical and Computer Engineering at UCLA](https://www
 
 <h2 id='Research Projects'>Selected Research Projects</h2>
 <div class="project">
+  <img src="/images/Lipsay.gif" alt="Project Image" class="project-image">
+  <div class="project-description">
+    <div class="project-title">Lipsay: On-Device, Personalized Silent Speech Input with Depth Sensing</div>
+    <div class="project-award">🚧 Ongoing · Coming to iPhone</div>
+    <div class="project-authors"><u><b>Xue Wang</b></u>, and Yang Zhang</div>
+    <div class="project-links">On-device silent speech recognition with the iPhone's depth camera, for messages and AI queries when you cannot speak aloud. It adapts to each user on the phone.</div>
+  </div>
+</div>
+
+<div class="project">
+  <img src="/images/EgoVeil.gif" alt="Project Image" class="project-image">
+  <div class="project-description">
+    <div class="project-title">EgoVeil: Personalized Privacy Reasoning for Egocentric Video</div>
+    <div class="project-authors"><u><b>Xue Wang</b></u>, and Yang Zhang (arXiv 2026)</div>
+    <div class="project-links"><a href="files/EgoVeil.pdf">[Paper]</a> <a href="https://arxiv.org/abs/2611.10578">[arXiv]</a> </div>
+  </div>
+</div>
+
+<div class="project">
   <img src="/images/Invisibility Cloak.gif" alt="Project Image" class="project-image">
   <div class="project-description">
     <div class="project-title">Invisibility Cloak: Personalized Smartwatch-Guided Camera Obfuscation</div>
