@@ -28,7 +28,7 @@ I'm a PhD candidate in [Electrical and Computer Engineering at UCLA](https://www
   <img src="/images/EgoVeil.gif" alt="Project Image" class="project-image">
   <div class="project-description">
     <div class="project-title">EgoVeil: Personalized Privacy Reasoning for Egocentric Video</div>
-    <div class="project-authors"><u><b>Xue Wang</b></u>, and Yang Zhang (arXiv 2026)</div>
+    <div class="project-authors"><u><b>Xue Wang</b></u>, and Yang Zhang</div>
     <div class="project-links"><a href="files/EgoVeil.pdf">[Paper]</a> <a href="https://arxiv.org/abs/2611.10578">[arXiv]</a> </div>
   </div>
 </div>
